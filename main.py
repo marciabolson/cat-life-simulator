@@ -1,4 +1,5 @@
 import pygame
+from src.cenario import desenhar_cenario
 
 # Inicializa o Pygame
 pygame.init()
@@ -28,7 +29,7 @@ while executando:
             executando = False
 
     # Preenche o fundo da janela
-    tela.fill(COR_FUNDO)
+    desenhar_cenario(tela)
 
     # Atualiza a tela
     pygame.display.flip()
